@@ -25,7 +25,7 @@ if grep -Fq 'generate-template: true' "$QUALITY_WORKFLOW"; then
 fi
 grep -Fq 'bash tests/template-packaging.sh' "$QUALITY_WORKFLOW" ||
   fail 'quality workflow omits template packaging checks'
-if grep -Fq "github.repository != 'feddericovonwernich/rust-service-template'" "$ROOT/.github/workflows/publish-image.yml"; then
+if grep -Fq "github.repository != 'fvw-development-center/rust-service-template'" "$ROOT/.github/workflows/publish-image.yml"; then
   fail 'image workflow skips the template'
 fi
 
@@ -80,7 +80,7 @@ expect_failure env PATH="$bin:$PATH" SERVICE_ROOT="$service" FAIL_CLONE=1 \
 
 PATH="$bin:$PATH" SERVICE_ROOT="$service" CLONE_CALL="$TMP/clone-call" \
   CLONE_DESTINATION="$TMP/clone-destination" GATE_CALL="$TMP/gate-call" "$HOOK"
-expected_clone="clone --depth 1 --branch main https://github.com/feddericovonwernich/service-workflows.git"
+expected_clone="clone --depth 1 --branch main https://github.com/fvw-development-center/service-workflows.git"
 grep -Fqx "$expected_clone $(cat "$TMP/clone-destination")" "$TMP/clone-call" ||
   fail 'central clone command changed'
 mapfile -t gate_call < "$TMP/gate-call"

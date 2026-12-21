@@ -58,4 +58,4 @@ It runs the central quality gate on the template checkout, builds its image, sca
 
 - [`docs/DESIGN.md`](docs/DESIGN.md) — approved architecture and service conventions.
 
-The template uses the public reusable workflows in [`feddericovonwernich/service-workflows`](https://github.com/feddericovonwernich/service-workflows). Business workflows and UI are out of scope.
+The template uses the public reusable workflows in [`fvw-development-center/service-workflows`](https://github.com/fvw-development-center/service-workflows). Business workflows and UI are out of scope.
