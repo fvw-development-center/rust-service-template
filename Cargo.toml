@@ -6,7 +6,7 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.100"
 description = "rust-template"
-repository = "https://github.com/feddericovonwernich/rust-service-template"
+repository = "https://github.com/fvw-development-center/rust-service-template"
 publish = false
 
 [lib]
@@ -55,4 +55,4 @@ cargo-llvm-cov = "0.9.2"
 cargo-mutants = "27.1.0"
 oasdiff = "1.41.0"
 
-# {% endcapture %}{% assign package_name = service_slug | prepend: 'name = "' | append: '"' %}{% assign description = service_name | prepend: 'description = "' | append: '"' %}{% assign repository = repository_owner | prepend: 'repository = "https://github.com/' | append: '/' | append: service_slug | append: '"' %}{{ manifest | replace: 'name = "rust-template"', package_name | replace: 'description = "rust-template"', description | replace: 'repository = "https://github.com/feddericovonwernich/rust-service-template"', repository }}
+# {% endcapture %}{% assign package_name = service_slug | prepend: 'name = "' | append: '"' %}{% assign description = service_name | prepend: 'description = "' | append: '"' %}{% assign repository = repository_owner | prepend: 'repository = "https://github.com/' | append: '/' | append: service_slug | append: '"' %}{{ manifest | replace: 'name = "rust-template"', package_name | replace: 'description = "rust-template"', description | replace: 'repository = "https://github.com/fvw-development-center/rust-service-template"', repository }}

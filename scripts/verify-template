@@ -10,7 +10,7 @@ rabbitmq=rust-service-template-rabbitmq-$RANDOM$RANDOM
 app=
 trap '[[ -z $app ]] || docker rm --force "$app" >/dev/null 2>&1 || true; docker rm --force "$rabbitmq" "$postgres" >/dev/null 2>&1 || true; docker network rm "$network" >/dev/null 2>&1 || true; rm -rf "$central"' EXIT
 
-git clone --depth 1 --branch main https://github.com/feddericovonwernich/service-workflows.git \
+git clone --depth 1 --branch main https://github.com/fvw-development-center/service-workflows.git \
   "$central/workflows"
 "$central/workflows/scripts/run-quality" "$service" "$service/target/quality/quality-evidence.json"
 
